@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="cv-orb" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#fdba74"/>
+      <stop offset="42%" stop-color="#f97316"/>
+      <stop offset="78%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="64" cy="64" r="61" fill="url(#cv-orb)"/>
+  <ellipse cx="48" cy="34" rx="22" ry="16" fill="#ffffff" opacity="0.14"/>
+
+  <!-- Iluminação + arrumação = leitura genérica de “mobiliário / lar” -->
+  <line x1="22" y1="96" x2="22" y2="60" stroke="#78350f" stroke-width="3.25" stroke-linecap="round"/>
+  <path
+    fill="#fff8f0"
+    stroke="#78350f"
+    stroke-width="2.25"
+    stroke-linejoin="round"
+    d="M10 60 L22 46 L34 60 Z"
+  />
+
+  <!-- Cómoda com gavetas -->
+  <rect
+    x="30"
+    y="54"
+    width="44"
+    height="44"
+    rx="5"
+    fill="#fff8f0"
+    stroke="#78350f"
+    stroke-width="2.25"
+  />
+  <path
+    stroke="#92400e"
+    stroke-width="2.15"
+    stroke-linecap="round"
+    opacity="0.9"
+    d="M37 66h30 M37 76h30 M37 86h30"
+  />
+  <!-- Puxadores discretos -->
+  <circle cx="61" cy="66" r="1.6" fill="#92400e" opacity="0.85"/>
+  <circle cx="61" cy="76" r="1.6" fill="#92400e" opacity="0.85"/>
+  <circle cx="61" cy="86" r="1.6" fill="#92400e" opacity="0.85"/>
+
+  <!-- Lupa -->
+  <circle
+    cx="76"
+    cy="44"
+    r="19"
+    fill="rgba(255,248,240,0.55)"
+    stroke="#78350f"
+    stroke-width="3.25"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    stroke="#78350f"
+    stroke-width="3.75"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    d="M91 58l14 15"
+  />
+</svg>
